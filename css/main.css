@@ -1,0 +1,23 @@
+.test {
+  background-image: url("/images/60fd11b09da95f4035ddbae124e8946e7a732ed0\ \(1\).jpg");
+}
+
+:root {
+  --main-color: #2196f3;
+  --secondary-color: #00296c;
+}
+
+.layer {
+  border-bottom: 2px solid white;
+  width: fit-content;
+}
+.layer-top {
+  transform: translateY(105%);
+  transition: all 0.6s;
+}
+.p-layer {
+  overflow: hidden;
+}
+.p-layer:hover .layer-top {
+  transform: translateY(-320%);
+}

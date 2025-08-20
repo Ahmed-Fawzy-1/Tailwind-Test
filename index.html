@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HouseFix Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/main.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+    <!-- Header -->
+
+
+    <div class="flex bg-black text-white py-3 justify-around">
+        <h4>Working Time: Mon - Thu 9:00 AM - 5:00 PM</h4>
+        <ul class="flex">
+            <li class="pe-3"><i class=" fa-solid fa-envelope me-1"></i> <span>info@template.com</span></li>
+            <li> <i class=" fa-solid fa-phone me-1 "></i><span>+ (100) 234-5678</span></li>
+        </ul>
+        <div class="flex space-x-4  ">
+            <div class="w-7 h-7 rounded-full bg-white flex items-center justify-center">
+                <i class="fa-brands fa-facebook text-black text-lg"></i>
+            </div>
+            <div class="w-7 h-7 rounded-full bg-white flex items-center justify-center">
+                <i class="fa-brands fa-whatsapp text-black text-lg"></i>
+            </div>
+            <div class="w-7 h-7 rounded-full bg-white flex items-center justify-center">
+                <i class="fa-brands fa-linkedin text-black text-lg"></i>
+            </div>
+            <div class="w-7 h-7 rounded-full bg-white flex items-center justify-center">
+                <i class="fa-regular fa-envelope text-black text-lg"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+    <header class="w-full bg-white shadow">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="logo">
+                <img src="images/Logo.png" alt="logo-img">
+
+            </div>
+            <nav class="hidden md:flex gap-6">
+                <a href="#" class="text-blue-600 ">Home v</a>
+                <a href="#" class="hover:text-blue-600">Services v</a>
+                <a href="#" class="hover:text-blue-600">About v</a>
+                <a href="#" class="hover:text-blue-600">Contact v </a>
+            </nav>
+            <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+                Schedule a Call
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative text-white h-screen flex items-center test bg-center bg-cover">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+
+            <div class="absolute inset-0 bg-cover bg-center opacity-40"
+                style="background-image: url( '60fd11b09da95f4035ddbae124e8946e7a732ed0 (1).jpg');"></div>
+
+            <div class="flex-1">
+                <h2 class="text-4xl font-bold mb-6">Plumbing Experts Right at Your Doorstep</h2>
+                <p class="text-white-600 mb-6">
+                    Our plumbers are the most recognized professionals globally because we’re committed to excellent
+                    service, and nothing wears on homeowners like the idea of handling plumbing problems. </p>
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    Request a Job Estimate
+                </button>
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    Pricing Plans </button>
+            </div>
+            <div class="flex-1 ">
+                <img src="/images/3b30397c62362c14a6a687ef4453a349ee0ac7c3.png" alt="Hero Image"
+                    class="rounded-lg h-screen  ">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-center text-blue-600 mb-4">Services We Provide __></p>
+            <h3 class="text-3xl font-bold mb-12 text-blue-900">The Best Plumbing Service & Maintanence</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+
+                    <img src="/images/999e5ca838fdb02fd5678cba7ea4d9ff9814f508.png" alt=" Service 1"
+                        class="mb-4 rounded">
+                    <i class="fa fa-wrench text-blue-500" aria-hidden="true"></i>
+
+                    <h4 class="font-bold mb-2">Plumbing Repairs</h4>
+                    <p class="[#00296C]">Lorem ipsum dolor sit amet consectetur. Adipiscing quis ornare hac
+                        convallis a diam gravida in. Ac in tempus leo dolor nisl donec erat consequat.</p>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/e56d93466da3980d31bfd3ba7dc51555a94b5d98.jpg" alt="Service 2"
+                        class="mb-4 rounded">
+                    <i class="fa fa-wrench text-blue-500" aria-hidden="true"></i>
+
+                    <h4 class="font-bold mb-2">Electrical Fixes</h4>
+                    <p class="text-blue-900">Lorem ipsum dolor sit amet consectetur. Adipiscing quis ornare hac
+                        convallis a diam gravida in. Ac in tempus leo dolor nisl donec erat consequat.</p>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/63bb86f0d089102c6e9e69069edc0403c654930c.jpg"" alt=" Service 3"
+                        class="mb-4 rounded">
+                    <i class="fa fa-wrench text-blue-500" aria-hidden="true"></i>
+
+                    <h4 class="font-bold mb-2">Home Renovation</h4>
+                    <p class="text-blue-900">Lorem ipsum dolor sit amet consectetur. Adipiscing quis ornare hac
+                        convallis a diam gravida in. Ac in tempus leo dolor nisl donec erat consequat.</p>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/e4d7463cf7561cbfeaed95d0e9ed142423aab9af.jpg" alt=" Service 1"
+                        class="mb-4 rounded">
+                    <i class="fa fa-wrench text-blue-500" aria-hidden="true"></i>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+
+                    <h4 class="font-bold mb-2">Plumbing Repairs</h4>
+                    <p class="text-blue-900">Lorem ipsum dolor sit amet consectetur. Adipiscing quis ornare hac
+                        convallis a diam gravida in. Ac in tempus leo dolor nisl donec erat consequat.</p>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/4105fc539962e8c1ed98414e645ec23a796cac4c.jpg" alt="Service 2"
+                        class="mb-4 rounded">
+                    <i class="fa fa-wrench text-blue-500" aria-hidden="true"></i>
+
+                    <h4 class="font-bold mb-2">Electrical Fixes</h4>
+                    <p class="text-blue-900">Lorem ipsum dolor sit amet consectetur. Adipiscing quis ornare hac
+                        convallis a diam gravida in. Ac in tempus leo dolor nisl donec erat consequat.</p>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/c67ef15db325131277fea3b1b57aa6a315ed410e.jpg" alt=" Service 3"
+                        class="mb-4 rounded">
+                    <i class="fa fa-wrench text-blue-500" aria-hidden="true"></i>
+
+                    <h4 class="font-bold mb-2">Home Renovation</h4>
+                    <p class="text-blue-900">Lorem ipsum dolor sit amet consectetur. Adipiscing quis ornare hac
+                        convallis a diam gravida in. Ac in tempus leo dolor nisl donec erat consequat.</p>
+                    <a href="#" class="text-blue-900">Learn More __></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+            <div class="flex-1">
+                <img src="/images/06e2b998a10b63442813424df27cb7163a36b7d1.jpg" alt="About Us"
+                    class="rounded-lg shadow-lg">
+            </div>
+            <div class="flex-1">
+                <h3 class="text-3xl font-bold mb-6">Taking regular plumbing care will save you time and money</h3>
+                <p class="text-blue-900 mb-6">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                </p>
+                <div class="mb-4">
+                    <ul class="icon-list mb-4">
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                    </ul>
+                </div>
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    More About As
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!--  Pricing Plans -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-center text-blue-600">Pricing Plans --></p>
+
+            <h3 class="text-3xl font-bold mb-12 text-sky-800">Affordable Pricing Plans</h3>
+            <div class="flex  text-center justify-center">
+                <h5>Monthly</h5>
+                <span><i class="fa-solid fa-toggle-on text-sky-600 fa-xl px-3"></i></span>
+                <h5>Annual</h5>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow">
+
+                    <h4 class="font-bold">Residential Plumbing</h4>
+
+                    <div class="flex text-center justify-center items-center">
+
+                        <h5 class="fa-3x text-sky-600">$199</h5> <span>/Month</span>
+                    </div>
+
+                    <ul class="icon-list mb-4">
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check mx-2 text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check mx-2  text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                    </ul>
+                    <button class="border border-blue-800 text-blue-900 px-4 py-3 rounded-lg hover:bg-blue-700">
+                        Get Started
+                    </button>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+
+
+                    <h4 class="font-bold">Commercial Plumbing</h4>
+                    <div class="flex text-center justify-center items-center">
+                        <h5 class="fa-3x text-sky-600">$499</h5> <span>/Month</span>
+
+                    </div>
+
+                    <ul class="icon-list mb-4">
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check mx-2 text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check mx-2 text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                    </ul>
+                    <button class="bg-blue-600 text-white px-4 py-3 rounded-lg hover:bg-blue-700">
+                        Get Started
+                    </button>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+
+                    <h4 class="font-bold">Service & Repair</h4>
+                    <div class="flex text-center justify-center items-center">
+                        <h5 class="fa-3x text-sky-600">$399</h5> <span>/Month</span>
+                    </div>
+
+                    <ul class="icon-list mb-4">
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check mx-2 text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                        <li class="text-blue-900 py-2"> <i
+                                class="fa-regular fa-circle-check mx-2 text-sky-400 fa-lg "></i><span>Praesent Sodales
+                                Orci</span> </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i>
+                            <span>Curabitur
+                                Dignissim</span>
+                        </li>
+                        <li class="text-blue-900 py-2"><i
+                                class="fa-regular fa-circle-check me-2 text-sky-400 fa-lg"></i><span>Nulla
+                                Condimentum</span></li>
+
+                    </ul>
+                    <button class=" border border-blue-800 text-blue-900 px-4 py-3 rounded-lg hover:bg-blue-700">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Recent Works -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-center text-blue-600">Featured Projects --></p>
+            <h2 class="text-3xl font-bold mb-8 text-center">Our Recent Works</h2>
+            <div class="flex text-center items-center justify-center">
+                <nav class="hidden md:flex gap-6  mb-5">
+                    <a href="#" class="hover:text-blue-600">All Projects</a>
+                    <a href="#" class="hover:text-blue-600">Commercial Services</a>
+                    <a href="#" class="hover:text-blue-600">Residential Services</a>
+                    <a href="#" class="hover:text-blue-600">Emergency Services </a>
+                </nav>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3  gap-3">
+                <div class="bg-white rounded-xl transition p-layer">
+                    <img src="/images/77886a0b31fdfac380dfe371f8789be5aa21a9d5.jpg" alt="Service 1"
+                        class="rounded w-full h-full">
+                    <div class="layer-top text-center text-white fa-md">
+                        <h4 class="layer mx-auto">Water Line Repair</h4>
+                        <p>Plumbing</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-layer transition">
+                    <img src="/images/a25e3736232da26e00cb7a497442399362b67d7d.jpg" alt="Service 2"
+                        class="rounded w-full h-full">
+                    <div class="layer-top text-center text-white fa-md">
+                        <h4 class="layer mx-auto">Water Line Repair</h4>
+                        <p>Plumbing</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl transition p-layer">
+                    <img src="/images/7f9a8c0c5e0ddca7dcb22fd440a1f7e15cf04f03.jpg" alt="Service 3"
+                        class="rounded w-full h-full">
+                    <div class="layer-top text-center text-white fa-md">
+                        <h4 class="layer mx-auto">Water Line Repair</h4>
+                        <p>Plumbing</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl transition p-layer">
+                    <img src="/images/8a95780a0be056ff1b8c31fdd7f0d0e70a48cff8.jpg" alt="Service 4"
+                        class="rounded w-full h-full">
+                    <div class="layer-top text-center text-white fa-md">
+                        <h4 class="layer mx-auto">Water Line Repair</h4>
+                        <p>Plumbing</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl transition p-layer">
+                    <img src="/images/3a8180fcb8d3b17ef34794a7f2c3274fe0c7e86a.jpg" alt="Service 5"
+                        class="rounded w-full h-full">
+                    <div class="layer-top text-center text-white fa-md">
+                        <h4 class="layer mx-auto">Water Line Repair</h4>
+                        <p>Plumbing</p>
+                    </div>
+
+                </div>
+
+                <div class="bg-white rounded-xl transition p-layer">
+                    <img src="/images/5850aa8b22d23ff128f0e7366e5a59c6ee62cec5.jpg" alt="Service 6"
+                        class="rounded w-full h-full">
+                    <div class="layer-top text-center text-white fa-md">
+                        <h4 class="layer mx-auto">Water Line Repair</h4>
+                        <p>Plumbing</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-sky-50">
+        <h2 class="fa-2x text-center py-3">Providing excellent services for the last 25 years</h2>
+        <div class="flex text-center items-center justify-center ">
+            <nav class="hidden md:flex gap-6  mb-5 ">
+                <div class="text-center justify-center items-center flex">
+                    <span><i class="fa-xl text-sky-400 fa-solid fa-hands-holding-child"></i></span>
+                    <div>
+                        <h5 class="fa-3x text-sky-600">1200+</h5> <span>Happy Customers</span>
+                    </div>
+                </div>
+                <div class="flex text-center justify-center items-center">
+                    <i class="fa-xl text-sky-400 fa-solid fa-faucet"></i>
+                    <div>
+                        <h5 class="fa-3x text-sky-600">8,714+</h5> <span>Installed Units</span>
+
+                    </div>
+                </div>
+
+                <div class="flex text-center justify-center items-center">
+                    <i class="fa-xl text-sky-400 fa-solid fa-building-columns"></i>
+                    <div>
+                        <h5 class="fa-3x text-sky-600">1600+</h5> <span>Home Served</span>
+
+                    </div>
+                </div>
+
+
+                <div class="flex text-center justify-center items-center">
+                    <i class="fa-xl text-sky-400 fa-solid fa-user-tie"></i>
+                    <div>
+                        <h5 class="fa-3x text-sky-600">500+</h5> <span>Professional</span>
+
+                    </div>
+                </div>
+        </div>
+
+
+
+        </nav>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-center text-blue-600">Customer Testimonial--></p>
+
+            <h3 class="text-3xl font-bold mb-12 text-sky-800">Our Partner & Customer Give
+                The Best Review For Us</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow">
+
+                    <h4 class="font-bold my-4"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i
+                            class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></h4>
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur. Pretium malesuada pulvinar sed feugiat sem est nisl
+                        pharetra. Facilisis ridiculus amet commodo aliquet a phasellus malesuada. Ac id quam mattis
+                        neque. Urna tellus ut maecenas interdum. Euismod egestas scelerisque.
+                    </p>
+                    <div class="flex my-3 ">
+                        <img src="images/Image3-Container.png" alt=" " class="size-20">
+                        <div class="px-5 py-3">
+                            <h3>Michael Adam</h3>
+                            <h5>Hotel Manager</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+
+
+                    <h4 class="font-bold my-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur. Pretium malesuada pulvinar sed feugiat sem est nisl
+                        pharetra. Facilisis ridiculus amet commodo aliquet a phasellus malesuada. Ac id quam mattis
+                        neque. Urna tellus ut maecenas interdum. Euismod egestas scelerisque.
+                    </p>
+                    <div class="flex my-3">
+                        <img src="images/Image-2Container.png" alt="" class="size-20">
+                        <div class="px-5 py-3">
+                            <h3>Wade Warren</h3>
+                            <h5>Marketing Coordinator</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+
+
+                    <h4 class="font-bold my-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur. Pretium malesuada pulvinar sed feugiat sem est nisl
+                        pharetra. Facilisis ridiculus amet commodo aliquet a phasellus malesuada. Ac id quam mattis
+                        neque. Urna tellus ut maecenas interdum. Euismod egestas scelerisque.
+                    </p>
+                    <div class="flex my-3">
+                        <img src="images/Image-Container.png" alt="" class="size-20">
+                        <div class="px-5 py-3">
+                            <h3>Albert Flores</h3>
+                            <h5>President of Sales</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Partners -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-center text-blue-600">Worked With --></p>
+            <h2 class="text-3xl font-bold mb-8 text-center">Our Partners</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition ">
+
+                    <img src="/images/Slack 2.png" alt=" Service 1" class="mb-4 rounded ">
+
+                </div>
+                <div class="bg-white p-6 rounded-xl  hover:shadow-lg transition">
+                    <img src="/images/WooCommerce 1.png" alt="Service 2" class="mb-4 rounded">
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/Sitpoint 1.png" alt=" Service 3" class="mb-4 rounded">
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/Group.png" alt=" Service 1" class="mb-4 rounded">
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/Netflix 1.png" alt="Service 2" class="mb-4 rounded">
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/Medium 1.png" alt=" Service 3" class="mb-4 rounded">
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/Amazon 1.png" alt="Service 2" class="mb-4 rounded">
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+                    <img src="/images/Adobe 1.png" alt=" Service 3" class="mb-4 rounded">
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Our Blog -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class=" text-blue-600">Our Blog --></p>
+            <h2 class="text-3xl font-bold mb-8 ">Emergency Tips & Tricks</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus semper placerat metus.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl hover:shadow-lg transition  flex  gap-4">
+                    <div>
+                        <img src="/images/8b0f194856a1f3744ea86c4514315427473378a9.png" alt=" Service 1"
+                            class="mb-4 rounded ">
+                    </div>
+
+                    <div>
+                        <h4 class="text-blue-900">The Do’s and Don’ts of Fixing a Blocked Drain</h4>
+                        <p class="text-sky-500">January 4, 2022</p>
+                        <p>The Do’s and Don’ts of Fixing a Blocked Drain Lorem ipsum dolor sit amet consectetur</p>
+                        <p class="text-blue-500">Read More</p>
+                    </div>
+
+                </div>
+                <div class="bg-white p-6 rounded-xl  hover:shadow-lg transition flex gap-4">
+                    <div>
+                        <img src="/images/19b1062a78f29d63492674c9f0c772048c3bb147.png  " alt="Service 2"
+                            class="mb-4 rounded">
+
+                    </div>
+                    <div>
+                        <h4 class="text-blue-900">The Do’s and Don’ts of Fixing a Blocked Drain</h4>
+                        <p class="text-sky-500">January 4, 2022</p>
+                        <p>The Do’s and Don’ts of Fixing a Blocked Drain Lorem ipsum dolor sit amet consectetur</p>
+                        <p class="text-blue-500">Read More</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition flex gap-4">
+                    <div>
+                        <img src="/images/5ce5cbdbfc19518a68ccdf60555bdf58eb64fb80.jpg" alt=" Service 3"
+                            class="mb-4 rounded">
+                    </div>
+
+                    <div>
+                        <h4 class="text-blue-900">The Do’s and Don’ts of Fixing a Blocked Drain</h4>
+                        <p class="text-sky-500">January 4, 2022</p>
+                        <p>The Do’s and Don’ts of Fixing a Blocked Drain Lorem ipsum dolor sit amet consectetur</p>
+                        <p class="text-blue-500">Read More</p>
+                    </div>
+
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition flex gap-4">
+                    <div>
+                        <img src="/images/4105fc539962e8c1ed98414e645ec23a796cac4c.jpg" alt=" Service 1"
+                            class="mb-4 rounded">
+                    </div>
+                    <div>
+                        <h4 class="text-blue-900">The Do’s and Don’ts of Fixing a Blocked Drain</h4>
+                        <p class="text-sky-500">January 4, 2022</p>
+                        <p>The Do’s and Don’ts of Fixing a Blocked Drain Lorem ipsum dolor sit amet consectetur</p>
+                        <p class="text-blue-500 "">Read More</p>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class= " text-center">
+                            <button
+                                class="bg-blue-500 text-white px-10 py-3 rounded-md hover:bg-blue-700  text-center my-5 ">
+                                See More Blogs
+                            </button>
+                    </div>
+
+                </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-black text-white py-10">
+        <div class="flex py-10 items-center justify-around">
+            <h3 class="text-4xl ">Contact us to get a quotation.</h3>
+            <button class="bg-red-600 text-white px-7 py-3 rounded-lg hover:bg-blue-700"> Contact Us</button>
+            <hr class="text-gray-600">
+        </div>
+
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-5 gap-8">
+            <div>
+                <h4 class="font-bold mb-4">Contact</h4>
+                <ul class="icon-list">
+                    <li><i class="fa-solid fa-location-dot"></i><span>3249 Henery Street, Kansas 67204</span></li>
+                    <li><i class=" fa-solid fa-envelope"></i> <span>info@template.com</span></li>
+                    <li> <i class=" fa-solid fa-phone"></i><span>+1 5589 55488 55</span></li>
+                    <li>
+                        <p class="text-2xl">Emergency 24/7 Service</p>
+                    </li>
+                    <li> <i class="text-red fa-solid fa-phone "></i><span>+1-800-777-584</span></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">HouseFix</h4>
+                <p>Your trusted handyman & plumber service.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Navigation</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:underline">Home</a></li>
+                    <li><a href="#" class="hover:underline">Services</a></li>
+                    <li><a href="#" class="hover:underline">About</a></li>
+                    <li><a href="#" class="hover:underline">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Template</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:underline">404</a></li>
+                    <li><a href="#" class="hover:underline">login</a></li>
+                    <li><a href="#" class="hover:underline">licenes</a></li>
+                    <li><a href="#" class="hover:underline">styleguide</a></li>
+                    <li><a href="#" class="hover:underline">changelog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4">Newsletter</h4>
+                <ul class="space-y-2">
+                    <li>
+                        <p>Get the latest tips and tricks, updates, offers and discount right into your mailbox.</p>
+                    </li>
+                    <li> <input type="email" placeholder="Your Email" class="border p-3 rounded-lg"></li>
+                    <li> <button class="bg-blue-600 text-white px-7 py-3 rounded-lg hover:bg-blue-700"> Subscribe
+                            Now</button></li>
+
+                </ul>
+            </div>
+
+
+
+            <div class="flex space-x-4  ">
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                    <i class="fa-brands fa-facebook text-black text-lg"></i>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                    <i class="fa-brands fa-whatsapp text-black text-lg"></i>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                    <i class="fa-brands fa-linkedin text-black text-lg"></i>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                    <i class="fa-regular fa-envelope text-black text-lg"></i>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
